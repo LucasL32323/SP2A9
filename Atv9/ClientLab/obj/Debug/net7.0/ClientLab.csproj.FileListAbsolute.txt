@@ -1,0 +1,14 @@
+C:\Users\Lucas\Desktop\Atv9\ClientLab\bin\Debug\net7.0\ClientLab.exe
+C:\Users\Lucas\Desktop\Atv9\ClientLab\bin\Debug\net7.0\ClientLab.deps.json
+C:\Users\Lucas\Desktop\Atv9\ClientLab\bin\Debug\net7.0\ClientLab.runtimeconfig.json
+C:\Users\Lucas\Desktop\Atv9\ClientLab\bin\Debug\net7.0\ClientLab.dll
+C:\Users\Lucas\Desktop\Atv9\ClientLab\bin\Debug\net7.0\ClientLab.pdb
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.AssemblyInfoInputs.cache
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.AssemblyInfo.cs
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.dll
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\refint\ClientLab.dll
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.pdb
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ClientLab.genruntimeconfig.cache
+C:\Users\Lucas\Desktop\Atv9\ClientLab\obj\Debug\net7.0\ref\ClientLab.dll
